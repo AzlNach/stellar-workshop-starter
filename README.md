@@ -114,9 +114,9 @@ execute real micro-transfers in USDC or XLM from a rewards pool to the device ow
 
 ### Soroban Testnet Contract ID
 
-When you deploy this contract to Soroban testnet, record the ID here:
+Current deployed contract on Soroban testnet:
 
-- **Testnet Contract ID**: `<YOUR_TESTNET_CONTRACT_ID>`
+- **Testnet Contract ID**: `CBGZA33ZDBIGWHW2JHTWYYYNTPXY5SZH6TEV5WP72JDQPNBH2ZANX2BJ`
 
 ---
 
